@@ -1,9 +1,9 @@
 Welcome to the Fisioterapia-Deportiva wiki!
 Aqui encontrarás:
-Conceptos
-Lesiones comunes
-Prevención
-Rehabilitación
+* Conceptos
+* Lesiones comunes
+* Prevención
+* Rehabilitación
 
 Indice 
 1. ¿Que es?
