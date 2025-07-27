@@ -1,1 +1,3 @@
 La fisioterapia deportiva es una especialidad de la fisioterapia centrada en la prevención, evaluación y tratamiento de lesiones relacionadas con la actividad física, de igual manera combina conocimientos avanzados en biomecánica, anatomía y ciencias del ejercicio, lo que permite diseñar estrategias personalizadas para cada deportista. Ya sea que se trate de un atleta de alto rendimiento o de alguien que practica ejercicio por gusto.
+
+![https://skal.cr/wp-content/uploads/2025/03/Fisioterapia-para-Lesiones-Deportivas.webp](https://skal.cr/wp-content/uploads/2025/03/Fisioterapia-para-Lesiones-Deportivas.webp)
