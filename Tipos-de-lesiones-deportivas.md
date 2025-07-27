@@ -3,3 +3,5 @@
 * Fracturas: Roturas óseas ocasionadas por impactos o caídas. Estas lesiones son graves y requieren inmovilización y rehabilitación prolongada.
 * Tendinopatías: Inflamación o irritación de los tendones debido al uso excesivo o movimientos repetitivos, frecuentes en actividades como el tenis o la natación.
 * Contusiones: Lesiones provocadas por golpes directos que generan hematomas y dolor localizado, comunes en deportes de contacto
+
+
